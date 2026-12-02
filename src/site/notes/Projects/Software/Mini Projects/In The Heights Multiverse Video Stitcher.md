@@ -8,6 +8,8 @@ This project is closely related to [[Projects/Software/CrowdSpeare - Crowdsource
 
 At the time of writing this, I don't have a demo of this project ready yet, but I'd like to have one soon.
 
+In the heights is on my mind because of the performance I say in [[Misc/What Was Up/November 2026\|November 2026]].
+
 ___
 
 Related projects I found online:
