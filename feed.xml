@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-11-26T00:13:58Z</updated>
+    <updated>2026-12-02T16:52:02Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -627,6 +627,32 @@ Yes. The field is usually described as &lt;strong&gt;LLM-based interactive drama
 
             </content>
             <atom:link href="https://brianscorner.net/projects/software/mini-projects/interest-based-you-tube-discovery/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                In The Heights Multiverse Video Stitcher
+                
+            </title>
+            <updated>2026-12-02T16:52:02.000Z</updated>
+            <id>https://brianscorner.net/projects/software/mini-projects/in-the-heights-multiverse-video-stitcher/</id>
+            <content type="html">
+                &lt;p&gt;I&#39;m working on a webpage that takes Youtube performances of &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/media-i-have-consumed/theater/in-the-heights/&quot;&gt;In The Heights&lt;/a&gt;, syncs them up with each other, and then lets you move between the videos as the performances are happening. Imagine one performance singing a song, and then switch to the next performance and it continues the song seamlessly.&lt;/p&gt;
+&lt;p&gt;This project is closely related to &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;CrowdSpeare - Crowdsourced Shakespeare Performances, or More&lt;/a&gt;, at least in spirit, because they both deal with stitching together different groups of performers to compose a performance that is usually just one cast.&lt;/p&gt;
+&lt;p&gt;At the time of writing this, I don&#39;t have a demo of this project ready yet, but I&#39;d like to have one soon.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Related projects I found online:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Infinite Bad Guy --  a YouTube Experiments creation, which is no longer active and cannot be viewed anymore, but it stitched together a few different renditions of a Billie Eilish song. You could click between different versions while it was playing. &lt;a href=&quot;https://experiments.withgoogle.com/infinite-bad-guy&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://experiments.withgoogle.com/infinite-bad-guy&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;In Bb 2.0 - &lt;a href=&quot;https://www.inbflat.net/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://www.inbflat.net/&lt;/a&gt; - A grid of Youtube videos, each with a different instrument, and you can start playing the videos in any amount or order and a unique musical piece will be performed.
+&lt;ul&gt;
+&lt;li&gt;This is really cool!! It&#39;s kind of amazing how something pleasant sounding comes out just by clicking random combinations.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+            </content>
+            <atom:link href="https://brianscorner.net/projects/software/mini-projects/in-the-heights-multiverse-video-stitcher/"></atom:link>
         </entry>
         <entry>
             <title>
@@ -1581,33 +1607,24 @@ With the snap of a finger:&lt;/p&gt;
                 Whats Up
                 
             </title>
-            <updated>2026-11-24T19:26:59.000Z</updated>
+            <updated>2026-12-02T16:52:02.000Z</updated>
             <id>https://brianscorner.net/misc/whats-up/</id>
             <content type="html">
                 &lt;p&gt;What&#39;s up. What&#39;s going on. What am I doing, reading, interesting stuff to share that I don&#39;t feel like making a separate page for. I don&#39;t expect myself to keep this super regularly updated or fully comprehensive of my activity - but it&#39;s a place to put stuff that I find noteworthy.&lt;/p&gt;
-&lt;h3 id=&quot;november-2026&quot; tabindex=&quot;-1&quot;&gt;November 2026&lt;/h3&gt;
+&lt;h3 id=&quot;december-2026&quot; tabindex=&quot;-1&quot;&gt;December 2026&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Getting into indie app developer mode.
+&lt;li&gt;Dev
 &lt;ul&gt;
-&lt;li&gt;I&#39;m planning to publish a simple free widget for Android which lets a user import their highlights from Google Play books. It&#39;s based on a project I worked on years ago (&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/play-books-notes-quiz-and-browser/&quot;&gt;Play Books Notes Quiz and Browser&lt;/a&gt;) but a simplified version. I really just want to get something into the app store. Aiming to have more exciting projects in the future.&lt;/li&gt;
-&lt;li&gt;For later on, I&#39;m working on &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/photo-prompt-journal/&quot;&gt;Photo Prompt Journal&lt;/a&gt;. But I want to focus on the above release first.&lt;/li&gt;
-&lt;li&gt;Added onto the roster now is &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;CrowdSpeare - Crowdsourced Shakespeare Performances, or More&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;For the most part, settled on a decision to go forward with LLC formation so that the Google Play doesn&#39;t leak my home address on app store pages. LLC formation isn&#39;t particularly cheap in NYC but I guess I&#39;ve decided it&#39;s worth it for me, given I value my privacy, and given that it&#39;s been a long term goal for a while to work on projects that could possibly eventually earn me some money on the side.&lt;/li&gt;
+&lt;li&gt;Continuing to work on &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/photo-prompt-journal/&quot;&gt;Photo Prompt Journal&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;In process of a closed testing phase for &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/play-books-notes-quiz-and-browser/#jumping-to-2026-releasing-a-simplified-version&quot;&gt;Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Still excited about &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;Crowdspeare&lt;/a&gt;. Also working on a related spinoff, &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/mini-projects/in-the-heights-multiverse-video-stitcher/&quot;&gt;In The Heights Multiverse Video Stitcher&lt;/a&gt; which I hope to put out publicly soon, quite excited about it.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;Thinking a bit about exploring &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/coding/creative-coding/&quot;&gt;Creative Coding&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Theater
-&lt;ul&gt;
-&lt;li&gt;Saw the &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/media-i-have-consumed/theater/in-the-heights/&quot;&gt;In The Heights&lt;/a&gt; revival at the NY City Center. It was a great performance, quite talented cast, and the show hit right on all the best moments.
-&lt;ul&gt;
-&lt;li&gt;^ Above is an understatement. It was an awesome performance!!! The show means a lot to me (mostly because of the phase of life I was in (college) when I was absorbing the soundtrack for the first time) and it translated so well from this cast (it was my first time seeing a real life production of it). I was tearing up throughout the performance and got major chills, especially at the end.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Had an impromptu &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/music/songwriting/&quot;&gt;music production&lt;/a&gt; session with a friend and excited to do more. I was just showing off &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/music/reaper-daw/&quot;&gt;Reaper&lt;/a&gt; because I recently set it up properly with my midi keyboard, and then we ended up fooling around until we had a scrappy silly song made.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id=&quot;past-months&quot; tabindex=&quot;-1&quot;&gt;Past months:&lt;/h4&gt;
 &lt;ul class=&quot;block-language-dataview&quot;&gt;
+&lt;li&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/misc/what-was-up/december-2026/&quot;&gt;December 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/misc/what-was-up/november-2026/&quot;&gt;November 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/misc/what-was-up/october-2026/&quot;&gt;October 2026&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/misc/what-was-up/september-2026/&quot;&gt;September 2026&lt;/a&gt;&lt;/li&gt;
@@ -1681,10 +1698,29 @@ With the snap of a finger:&lt;/p&gt;
                 November 2026
                 
             </title>
-            <updated>2026-11-17T03:55:52.000Z</updated>
+            <updated>2026-12-02T16:52:02.000Z</updated>
             <id>https://brianscorner.net/misc/what-was-up/november-2026/</id>
             <content type="html">
-                &lt;p&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/misc/whats-up/&quot;&gt;Whats Up&lt;/a&gt;&lt;/p&gt;
+                &lt;ul&gt;
+&lt;li&gt;Getting into indie app developer mode.
+&lt;ul&gt;
+&lt;li&gt;I&#39;m planning to publish a simple free widget for Android which lets a user import their highlights from Google Play books. It&#39;s based on a project I worked on years ago (&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/play-books-notes-quiz-and-browser/&quot;&gt;Play Books Notes Quiz and Browser&lt;/a&gt;) but a simplified version. I really just want to get something into the app store. Aiming to have more exciting projects in the future.&lt;/li&gt;
+&lt;li&gt;For later on, I&#39;m working on &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/photo-prompt-journal/&quot;&gt;Photo Prompt Journal&lt;/a&gt;. But I want to focus on the above release first.&lt;/li&gt;
+&lt;li&gt;Added onto the roster now is &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;CrowdSpeare - Crowdsourced Shakespeare Performances, or More&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Thinking a bit about exploring &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/coding/creative-coding/&quot;&gt;Interests/Creative/Coding/Creative Coding&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Theater
+&lt;ul&gt;
+&lt;li&gt;Saw the &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/media-i-have-consumed/theater/in-the-heights/&quot;&gt;In The Heights&lt;/a&gt; revival at the NY City Center. It was a great performance, quite talented cast, and the show hit right on all the best moments.
+&lt;ul&gt;
+&lt;li&gt;^ Above is an understatement. It was an awesome performance!!! The show means a lot to me (mostly because of the phase of life I was in (college) when I was absorbing the soundtrack for the first time) and it translated so well from this cast (it was my first time seeing a real life production of it). I was tearing up throughout the performance and got major chills, especially at the end.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Had an impromptu &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/music/songwriting/&quot;&gt;music production&lt;/a&gt; session with a friend and excited to do more. I was just showing off &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/music/reaper-daw/&quot;&gt;Reaper&lt;/a&gt; because I recently set it up properly with my midi keyboard, and then we ended up fooling around until we had a scrappy silly song made.&lt;/li&gt;
+&lt;/ul&gt;
 
             </content>
             <atom:link href="https://brianscorner.net/misc/what-was-up/november-2026/"></atom:link>
@@ -1820,6 +1856,19 @@ With the snap of a finger:&lt;/p&gt;
 
             </content>
             <atom:link href="https://brianscorner.net/misc/what-was-up/july-2026/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                December 2026
+                
+            </title>
+            <updated>2026-12-02T16:52:02.000Z</updated>
+            <id>https://brianscorner.net/misc/what-was-up/december-2026/</id>
+            <content type="html">
+                &lt;p&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/misc/whats-up/&quot;&gt;Whats Up&lt;/a&gt;]&lt;/p&gt;
+
+            </content>
+            <atom:link href="https://brianscorner.net/misc/what-was-up/december-2026/"></atom:link>
         </entry>
         <entry>
             <title>
@@ -9084,12 +9133,12 @@ Experimenting with the idea of scraping the captions from Tiktok videos of someo
                 Book Highlights Color Code
                 
             </title>
-            <updated>2026-11-25T05:23:39.000Z</updated>
+            <updated>2026-12-02T16:52:02.000Z</updated>
             <id>https://brianscorner.net/interests/reading/book-highlights-color-code/</id>
             <content type="html">
                 &lt;p&gt;I like to highlight passages that stand out to me in e-books&lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#fn1&quot; id=&quot;fnref1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt;. Over the years I&#39;ve developed a sort of loose color code for when I highlight something:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;yellow for something in the writing that just generally stands out&lt;/li&gt;
+&lt;li&gt;yellow for something in the writing that just generally stands out, like a good saying or a nice description&lt;/li&gt;
 &lt;li&gt;blue for something that is funny according to some inside joke with myself or an allusion to other material&lt;/li&gt;
 &lt;li&gt;red for the sage life advice stuff that I want to mark as something significant for me to remember and look back on&lt;/li&gt;
 &lt;li&gt;green for something related to my specific reason for reading the book, or more lately, just a catch-all if I want to add commentary on my experience of reading the book&lt;/li&gt;
