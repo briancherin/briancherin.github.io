@@ -4,18 +4,16 @@
 
 What's up. What's going on. What am I doing, reading, interesting stuff to share that I don't feel like making a separate page for. I don't expect myself to keep this super regularly updated or fully comprehensive of my activity - but it's a place to put stuff that I find noteworthy.
 
-### November 2026
-- Getting into indie app developer mode. 
-	- I'm planning to publish a simple free widget for Android which lets a user import their highlights from Google Play books. It's based on a project I worked on years ago ([[Projects/Software/Play Books Notes Quiz and Browser\|Play Books Notes Quiz and Browser]]) but a simplified version. I really just want to get something into the app store. Aiming to have more exciting projects in the future.
-	- For later on, I'm working on [[Projects/Software/Photo Prompt Journal\|Photo Prompt Journal]]. But I want to focus on the above release first.
-	- Added onto the roster now is [[Projects/Software/CrowdSpeare - Crowdsourced Shakespeare Performances, or More\|CrowdSpeare - Crowdsourced Shakespeare Performances, or More]]
-- Thinking a bit about exploring [[Interests/Creative/Coding/Creative Coding\|Creative Coding]]
-- Theater
-	- Saw the [[Media I Have Consumed/Theater/In The Heights\|In The Heights]] revival at the NY City Center. It was a great performance, quite talented cast, and the show hit right on all the best moments.
-		- ^ Above is an understatement. It was an awesome performance!!! The show means a lot to me (mostly because of the phase of life I was in (college) when I was absorbing the soundtrack for the first time) and it translated so well from this cast (it was my first time seeing a real life production of it). I was tearing up throughout the performance and got major chills, especially at the end. 
-- Had an impromptu [[Interests/Creative/Music/Songwriting\|music production]] session with a friend and excited to do more. I was just showing off [[Interests/Creative/Music/Reaper DAW\|Reaper]] because I recently set it up properly with my midi keyboard, and then we ended up fooling around until we had a scrappy silly song made.
+### December 2026
+- Dev
+	- For the most part, settled on a decision to go forward with LLC formation so that the Google Play doesn't leak my home address on app store pages. LLC formation isn't particularly cheap in NYC but I guess I've decided it's worth it for me, given I value my privacy, and given that it's been a long term goal for a while to work on projects that could possibly eventually earn me some money on the side.
+	- Continuing to work on [[Projects/Software/Photo Prompt Journal\|Photo Prompt Journal]]
+	- In process of a closed testing phase for [[Projects/Software/Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version\|Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version]]. 
+	- Still excited about [[Projects/Software/CrowdSpeare - Crowdsourced Shakespeare Performances, or More\|Crowdspeare]]. Also working on a related spinoff, [[Projects/Software/Mini Projects/In The Heights Multiverse Video Stitcher\|In The Heights Multiverse Video Stitcher]] which I hope to put out publicly soon, quite excited about it.
+
 
 #### Past months:
+- [[Misc/What Was Up/December 2026\|December 2026]]
 - [[Misc/What Was Up/November 2026\|November 2026]]
 - [[Misc/What Was Up/October 2026\|October 2026]]
 - [[Misc/What Was Up/September 2026\|September 2026]]
