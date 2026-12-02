@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-12-02T16:52:02Z</updated>
+    <updated>2026-12-02T16:59:24Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -633,12 +633,13 @@ Yes. The field is usually described as &lt;strong&gt;LLM-based interactive drama
                 In The Heights Multiverse Video Stitcher
                 
             </title>
-            <updated>2026-12-02T16:52:02.000Z</updated>
+            <updated>2026-12-02T16:59:24.000Z</updated>
             <id>https://brianscorner.net/projects/software/mini-projects/in-the-heights-multiverse-video-stitcher/</id>
             <content type="html">
                 &lt;p&gt;I&#39;m working on a webpage that takes Youtube performances of &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/media-i-have-consumed/theater/in-the-heights/&quot;&gt;In The Heights&lt;/a&gt;, syncs them up with each other, and then lets you move between the videos as the performances are happening. Imagine one performance singing a song, and then switch to the next performance and it continues the song seamlessly.&lt;/p&gt;
 &lt;p&gt;This project is closely related to &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;CrowdSpeare - Crowdsourced Shakespeare Performances, or More&lt;/a&gt;, at least in spirit, because they both deal with stitching together different groups of performers to compose a performance that is usually just one cast.&lt;/p&gt;
 &lt;p&gt;At the time of writing this, I don&#39;t have a demo of this project ready yet, but I&#39;d like to have one soon.&lt;/p&gt;
+&lt;p&gt;In the heights is on my mind because of the performance I say in &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/misc/what-was-up/november-2026/&quot;&gt;November 2026&lt;/a&gt;.&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;Related projects I found online:&lt;/p&gt;
 &lt;ul&gt;
