@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-12-02T21:13:01Z</updated>
+    <updated>2026-12-09T14:29:57Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -1618,6 +1618,19 @@ With the snap of a finger:&lt;/p&gt;
 
             </content>
             <atom:link href="https://brianscorner.net/musings/if-an-ai-art-falls-in-a-forest/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                I am glad my voice does not sound like AI
+                
+            </title>
+            <updated>2026-12-09T14:29:57.000Z</updated>
+            <id>https://brianscorner.net/musings/i-am-glad-my-voice-does-not-sound-like-ai/</id>
+            <content type="html">
+                &lt;p&gt;I am glad that my voice does not sound like AI. When i work on a project like &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;CrowdSpeare&lt;/a&gt; or &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/photo-prompt-journal/&quot;&gt;Photo Prompt Journal&lt;/a&gt;, I&#39;ll sometimes use AI assistance to generate an initial UI. One of the worst side effects of this is AI-sounding text. Anyone who knows AI can tell that the text was written by AI. As a result, I end up going and replacing the text with my own phrasing. And it&#39;s easy to do so, because I know what I&#39;m trying to say and my natural voice is just that, natural. Not AI sounding. I don&#39;t have to try. I&#39;m not saying I&#39;m good at picking the perfect wording for the most optimal UX, but  these days, at least to my taste, flawed but organic text is much preferable to obviously-LLM text.&lt;/p&gt;
+
+            </content>
+            <atom:link href="https://brianscorner.net/musings/i-am-glad-my-voice-does-not-sound-like-ai/"></atom:link>
         </entry>
         <entry>
             <title>
@@ -9299,6 +9312,18 @@ Experimenting with the idea of scraping the captions from Tiktok videos of someo
                 
             </content>
             <atom:link href="https://brianscorner.net/interests/misc/hypnosis/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                Geocaching
+                
+            </title>
+            <updated>2026-12-09T14:29:57.000Z</updated>
+            <id>https://brianscorner.net/interests/misc/geocaching/</id>
+            <content type="html">
+                
+            </content>
+            <atom:link href="https://brianscorner.net/interests/misc/geocaching/"></atom:link>
         </entry>
         <entry>
             <title>
