@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/musings/i-am-glad-my-voice-does-not-sound-like-ai/","dgPassFrontmatter":true}
+---
+
+I am glad that my voice does not sound like AI. When i work on a project like [[Projects/Software/CrowdSpeare - Crowdsourced Shakespeare Performances, or More\|CrowdSpeare]] or [[Projects/Software/Photo Prompt Journal\|Photo Prompt Journal]], I'll sometimes use AI assistance to generate an initial UI. One of the worst side effects of this is AI-sounding text. Anyone who knows AI can tell that the text was written by AI. As a result, I end up going and replacing the text with my own phrasing. And it's easy to do so, because I know what I'm trying to say and my natural voice is just that, natural. Not AI sounding. I don't have to try. I'm not saying I'm good at picking the perfect wording for the most optimal UX, but  these days, at least to my taste, flawed but organic text is much preferable to obviously-LLM text.
