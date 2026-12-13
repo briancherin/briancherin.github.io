@@ -33,3 +33,9 @@ Section 2 - 
 - of course have to mention, it was cool when roberto found the journal of adam ewing, which revealed why that section ended abruptly (because his copy was worn out at the end?? Something about the binding being worn out). Also wonder if we'll get more of ewing's story.
 
 
+
+The first Luisa Rey mystery
+- My god, now this was a page turner. What a cliff hanger. 
+- Very intrigued by the parallels between Luisa and Frobisher. This is what I'm reading this book for! Very exciting. Not sure yet what exactly the links between the generations are. Are they coincidences, or some kind of reincarnation thing? Or something in between. Excited to watch this unfold and have the revelations of what these links are and if we've already seen some more.
+
+
