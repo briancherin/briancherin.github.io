@@ -10,6 +10,10 @@ What's up. What's going on. What am I doing, reading, interesting stuff to share
 	- Continuing to work on [[Projects/Software/Photo Prompt Journal\|Photo Prompt Journal]]
 	- In process of a closed testing phase for [[Projects/Software/Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version\|Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version]]. 
 	- Still excited about [[Projects/Software/CrowdSpeare - Crowdsourced Shakespeare Performances, or More\|Crowdspeare]]. Also working on a related spinoff, [[Projects/Software/Mini Projects/In The Heights Multiverse Video Stitcher\|In The Heights Multiverse Video Stitcher]] which I hope to put out publicly soon, quite excited about it.
+- Culture
+	- Saw *Rocky Horror Show* on Broadway. Very fun!
+	- Saw a screening of *The Debut*, a new A24 film, and there was a Q&A with Jessie Eisenberg (the director) and Julianne Moore (lead actor). Really awesome experience. Liked the movie a lot too. 
+- Went on a hike: [[Lifestyle/Travel/Cold Spring Day Hike - December 10, 2026\|Cold Spring Day Hike - December 10, 2026]]
 
 
 #### Past months:
