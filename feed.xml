@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-12-13T01:29:23Z</updated>
+    <updated>2026-12-13T01:34:13Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -3674,6 +3674,27 @@ One final note, on my experience writing this right now (spent about 1hr 45 min 
 
             </content>
             <atom:link href="https://brianscorner.net/media-i-have-consumed/podcasts/indie-hackers-podcast/1-second-everyday-indie-hackers-podcast/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                Creator of 2048 - Hey Good Game Podcast
+                
+            </title>
+            <updated>2026-12-13T01:34:13.000Z</updated>
+            <id>https://brianscorner.net/media-i-have-consumed/podcasts/creator-of-2048-hey-good-game-podcast/</id>
+            <content type="html">
+                &lt;p&gt;&lt;a href=&quot;https://www.hey.gg/podcast/2048&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://www.hey.gg/podcast/2048&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;(Been thinking about app and/or game development lately, and I think I googled whether the 2048 creator made money from it, and stumbled upon this podcast and listened to it.)&lt;/p&gt;
+&lt;p&gt;One of the biggest points he made was that he at first felt like his idea wasn&#39;t original enough (because he had based it on some similar related games), so hesitated in monetizing it (eg adding ads), but eventually he came to terms with it, in that most innovation is based on previous things, and he did do something valuable by making his version.&lt;/p&gt;
+&lt;p&gt;Took just a couple notes while listening:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&amp;quot;we as a culture don&#39;t often do things that are completely original. Often do explorations on top of existing art, we stand on the shoulders of giants with everything we do and experience in daily life&amp;quot;&lt;/li&gt;
+&lt;li&gt;look at existing thing for what it is, ask what else could it be or what else could you make from it&lt;/li&gt;
+&lt;li&gt;kept it free at first because he was conflicted about making money from something that was strongly based on derivative works.&lt;/li&gt;
+&lt;/ul&gt;
+
+            </content>
+            <atom:link href="https://brianscorner.net/media-i-have-consumed/podcasts/creator-of-2048-hey-good-game-podcast/"></atom:link>
         </entry>
         <entry>
             <title>
