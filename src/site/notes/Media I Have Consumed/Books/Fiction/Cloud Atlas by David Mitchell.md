@@ -39,3 +39,11 @@ The first Luisa Rey mystery
 - Very intrigued by the parallels between Luisa and Frobisher. This is what I'm reading this book for! Very exciting. Not sure yet what exactly the links between the generations are. Are they coincidences, or some kind of reincarnation thing? Or something in between. Excited to watch this unfold and have the revelations of what these links are and if we've already seen some more.
 
 
+Ghastly Cavendish
+- Just finished it... did he die?? Then how did he write the memoir?
+- Getting trapped in the elderly home was anxiety inducing nightmare fuel. Movies like Cuckoo's Nest make it feel like he could just escape, but the harsh dull reality is that he'd probably really be trapped there.
+- The most shattering part of this section was the Luisa Rey manuscript. My highlight notes while reading:
+	- Is this implying that story was fictional (in universe fictional)? Which may also imply the letters to sixsmith to frobisher were made up, which may also imply that the ewing journal was made up??
+	- I find myself feeling discomfort that the prior stories may have been in universe fiction. But... This whole book is a fiction. Is it any different? Within those stories, the characters feel real, so they are, within their own reference frame. "Dreams are real while they last. Can we say more of life?"^[A quote I love, in the context of (lucid, or not) [[Interests/Dreams/Dreams\|dreaming]]] --> these stories are real in their own frame; can we say more of the outermost layer of this book?
+
+
