@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-12-15T01:42:06Z</updated>
+    <updated>2026-12-15T21:04:24Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -10795,6 +10795,195 @@ Gen 3 images of my potential costume slifhtly diff styles each
 
             </content>
             <atom:link href="https://brianscorner.net/creations/comic/unnecessary-upgrade/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                Infinite Self
+                
+            </title>
+            <updated>2026-12-15T21:04:24.000Z</updated>
+            <id>https://brianscorner.net/creations/comic/infinite-self/</id>
+            <content type="html">
+                &lt;style&gt;
+.comic-carousel {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  margin: 1rem calc(50% - 50vw) 0;
+  padding: 0 max(12px, calc((100vw - 860px) / 2)) 14px;
+  scrollbar-width: thin;
+}
+.comic-carousel figure {
+  flex: 0 0 min(100%, 860px);
+  scroll-snap-align: center;
+  scroll-margin-top: calc(6rem + env(safe-area-inset-top));
+  margin: 0;
+}
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; p {
+  margin: 0;
+  overflow: hidden;
+  background: &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#f7f3ea&quot;&gt;#f7f3ea&lt;/a&gt;;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  border-radius: 6px;
+}
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  max-height: 78vh;
+  object-fit: contain;
+}
+/* Balance the uneven light on the paper while keeping the pencil marks intact. */
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; img,
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self-page&quot;&gt;#infinite-self-page&lt;/a&gt; img {
+  filter: saturate(0.55) contrast(1.35) brightness(1.72);
+}
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#comic-panel-01&quot;&gt;#comic-panel-01&lt;/a&gt; img,
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#comic-panel-02&quot;&gt;#comic-panel-02&lt;/a&gt; img {
+  filter: saturate(0.4) contrast(2.15) brightness(1.56);
+}
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#comic-panel-03&quot;&gt;#comic-panel-03&lt;/a&gt; img,
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#comic-panel-05&quot;&gt;#comic-panel-05&lt;/a&gt; img,
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#comic-panel-06&quot;&gt;#comic-panel-06&lt;/a&gt; img {
+  filter: saturate(0.5) contrast(1.6) brightness(1.63);
+}
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#comic-panel-04&quot;&gt;#comic-panel-04&lt;/a&gt; img,
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#comic-panel-08&quot;&gt;#comic-panel-08&lt;/a&gt; img,
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#comic-panel-11&quot;&gt;#comic-panel-11&lt;/a&gt; img {
+  filter: saturate(0.55) contrast(1.32) brightness(1.83);
+}
+&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#infinite-self&quot;&gt;#infinite-self&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#comic-panel-12&quot;&gt;#comic-panel-12&lt;/a&gt; img {
+  filter: saturate(0.6) contrast(1.13) brightness(1.89);
+}
+.comic-carousel figcaption {
+  margin-top: 8px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+.comic-panel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+.comic-panel-controls a,
+.comic-panel-controls span {
+  min-width: 2.25rem;
+  min-height: 2rem;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 999px;
+  text-decoration: none;
+}
+.comic-panel-controls .comic-panel-count {
+  min-width: 4.5rem;
+  border: 0;
+}
+.comic-panel-controls .is-disabled {
+  opacity: 0.35;
+}
+.comic-panel-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+  margin: 0.75rem 0 1.6rem;
+}
+.comic-panel-nav a {
+  min-width: 2rem;
+  min-height: 2rem;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 999px;
+  text-decoration: none;
+}
+.comic-full-page img {
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  margin: 1rem auto;
+  background: &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#f7f3ea&quot;&gt;#f7f3ea&lt;/a&gt;;
+  border: 1px solid rgba(0, 0, 0, 0.14);
+  border-radius: 6px;
+}
+&lt;/style&gt;
+&lt;div class=&quot;comic-carousel&quot; id=&quot;infinite-self&quot; aria-label=&quot;Infinite Self comic carousel&quot; style=&quot;display: flex; gap: 18px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-behavior: smooth; margin: 1rem calc(50% - 50vw) 0; padding: 0 max(12px, calc((100vw - 860px) / 2)) 14px; scrollbar-width: thin;&quot;&gt;
+&lt;figure id=&quot;comic-panel-01&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-01.jpg&quot; alt=&quot;Infinite Self comic panel 1 — A short-haired person faces forward, both eyes shaded in pencil.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;span class=&quot;is-disabled&quot; aria-hidden=&quot;true&quot;&gt;&amp;larr;&lt;/span&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;1 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-02&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-02&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-02.jpg&quot; alt=&quot;Infinite Self comic panel 2 — The view closes in on one wide-open eye.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-01&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;2 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-03&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-03&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-03.jpg&quot; alt=&quot;Infinite Self comic panel 3 — The eye fills the frame. A fleck of light shines in the pupil.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-02&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;3 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-04&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-04&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-04.jpg&quot; alt=&quot;Infinite Self comic panel 4 — A close-up of the iris shows irregular shapes around the dark pupil.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-03&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;4 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-05&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-05&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-05.jpg&quot; alt=&quot;Infinite Self comic panel 5 — Only the curved edge of the pupil remains on the right.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-04&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;5 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-06&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-06&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-06.jpg&quot; alt=&quot;Infinite Self comic panel 6 — Angular fragments float beside a dark, jagged mass.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-05&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;6 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-07&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-07&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-07.jpg&quot; alt=&quot;Infinite Self comic panel 7 — Beneath the floating fragments, a figure raises both arms over its head.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-06&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;7 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-08&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-08&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-08.jpg&quot; alt=&quot;Infinite Self comic panel 8 — Seen from the side, the silhouette reaches up with both arms.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-07&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;8 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-09&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-09&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-09.jpg&quot; alt=&quot;Infinite Self comic panel 9 — The figure sits with arms spread on a curved surface. The handwritten date reads 9/5/2020.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-08&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;9 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-10&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-10&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-10.jpg&quot; alt=&quot;Infinite Self comic panel 10 — From farther away, the figure sits cross-legged in the middle of an oval.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-09&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;10 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-11&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-11&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-11.jpg&quot; alt=&quot;Infinite Self comic panel 11 — The oval takes the shape of an eye, with the seated figure at its center.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-10&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;11 / 12&lt;/span&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-12&quot; aria-label=&quot;Next panel&quot; title=&quot;Next panel&quot;&gt;&amp;rarr;&lt;/a&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure id=&quot;comic-panel-12&quot; style=&quot;flex: 0 0 min(100%, 860px); scroll-snap-align: center; margin: 0;&quot;&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/panel-12.jpg&quot; alt=&quot;Infinite Self comic panel 12 — The figure curls into the dark pupil of the eye.&quot; /&gt;&lt;/p&gt;
+&lt;figcaption class=&quot;comic-panel-controls&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#comic-panel-11&quot; aria-label=&quot;Previous panel&quot; title=&quot;Previous panel&quot;&gt;&amp;larr;&lt;/a&gt;&lt;span class=&quot;comic-panel-count&quot;&gt;12 / 12&lt;/span&gt;&lt;span class=&quot;is-disabled&quot; aria-hidden=&quot;true&quot;&gt;&amp;rarr;&lt;/span&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/div&gt;
+&lt;nav class=&quot;comic-panel-nav&quot; aria-label=&quot;Comic panel navigation&quot;&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-01&quot; aria-label=&quot;Go to panel 1&quot;&gt;1&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-02&quot; aria-label=&quot;Go to panel 2&quot;&gt;2&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-03&quot; aria-label=&quot;Go to panel 3&quot;&gt;3&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-04&quot; aria-label=&quot;Go to panel 4&quot;&gt;4&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-05&quot; aria-label=&quot;Go to panel 5&quot;&gt;5&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-06&quot; aria-label=&quot;Go to panel 6&quot;&gt;6&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-07&quot; aria-label=&quot;Go to panel 7&quot;&gt;7&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-08&quot; aria-label=&quot;Go to panel 8&quot;&gt;8&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-09&quot; aria-label=&quot;Go to panel 9&quot;&gt;9&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-10&quot; aria-label=&quot;Go to panel 10&quot;&gt;10&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-11&quot; aria-label=&quot;Go to panel 11&quot;&gt;11&lt;/a&gt;
+  &lt;a href=&quot;https://brianscorner.net/#comic-panel-12&quot; aria-label=&quot;Go to panel 12&quot;&gt;12&lt;/a&gt;
+&lt;/nav&gt;
+&lt;details class=&quot;comic-full-page&quot; id=&quot;infinite-self-page&quot;&gt;
+&lt;summary&gt;Full-page view&lt;/summary&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Creations/Comic/Assets/Infinite%20Self/full-sheet.jpg&quot; alt=&quot;Full page of Infinite Self&quot; /&gt;&lt;/p&gt;
+&lt;/details&gt;
+
+            </content>
+            <atom:link href="https://brianscorner.net/creations/comic/infinite-self/"></atom:link>
         </entry>
         <entry>
             <title>
