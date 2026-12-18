@@ -9,7 +9,7 @@ What's up. What's going on. What am I doing, reading, interesting stuff to share
 	- For the most part, settled on a decision to go forward with LLC formation so that the Google Play doesn't leak my home address on app store pages. LLC formation isn't particularly cheap in NYC but I guess I've decided it's worth it for me, given I value my privacy, and given that it's been a long term goal for a while to work on projects that could possibly eventually earn me some money on the side.
 	- Continuing to work on [[Projects/Software/Photo Prompt Journal\|Photo Prompt Journal]]
 	- In process of a closed testing phase for [[Projects/Software/Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version\|Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version]]. 
-	- Still excited about [[Projects/Software/CrowdSpeare - Crowdsourced Shakespeare Performances, or More\|Crowdspeare]]. Also working on a related spinoff, [[Projects/Software/Mini Projects/In The Heights Multiverse Video Stitcher\|In The Heights Multiverse Video Stitcher]] which I hope to put out publicly soon, quite excited about it.
+	- Still excited about [[Projects/Software/CrowdSpeare - Crowdsourced Shakespeare Performances, or More\|Crowdspeare]]. Also working on a related spinoff, [[Projects/Software/Mini Projects/Theatrical Multiverse\|Theatrical Multiverse]] which I hope to put out publicly soon, quite excited about it.
 - Culture
 	- Saw *Rocky Horror Show* on Broadway. Very fun!
 	- Saw a screening of *The Debut*, a new A24 film, and there was a Q&A with Jessie Eisenberg (the director) and Julianne Moore (lead actor). Really awesome experience. Liked the movie a lot too. 

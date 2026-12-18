@@ -2,7 +2,11 @@
 {"dg-publish":true,"permalink":"/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/","dgPassFrontmatter":true}
 ---
 
-I was laying in bed a few nights ago when this idea spawned into existence and I couldn't stop thinking about it. It's kind of a silly idea, but I think it would be fun to create.
+Site: https://crowdspeare.com/ -- Currently, I just have an email signup form for future updates to the project. [[Projects/Software/Mini Projects/Theatrical Multiverse\|Theatrical Multiverse]] also became part of the root site.
+
+___
+
+A few nights ago, this idea spawned into existence and I couldn't stop thinking about it. It's kind of a silly idea, but I think it would be fun to create.
 
 Here's the idea: Select a Shakespeare play and put up the script online. Divide it into short segments (i.e. each speaking line is one segment). Users claim a segment and upload a video of them speaking or acting out that dialogue. Eventually there will be a video for every speaking part, and putting it all together, it will be a Shakespeare performance made up of all these individual parts stitched together.
 

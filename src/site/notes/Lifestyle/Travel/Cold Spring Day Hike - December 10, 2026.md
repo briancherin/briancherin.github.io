@@ -62,7 +62,7 @@ I ate it at a bench near the path towards the train station, which featured a pl
 
 I am not one to listen to music or anything at all when on a hike. I'm here to be immersed in nature. It was a nice lack of input compared to normal NYC life where a commute often has me listening to a podcast or music. Four hours with just my own thoughts. I need this more often than I let(/make) myself have it these days. 
 
-Trail thoughts were normal thoughts about various topics. One notable mention is the current project I'm working on, [[Projects/Software/Mini Projects/In The Heights Multiverse Video Stitcher\|In The Heights Multiverse Video Stitcher]], which I've been thinking about a lot in general, about what I need to work on and what I need to do to launch and promote it, and I couldn't avoid those thoughts here. But I didn't mind, because why should I quell my enthusiasm for my own project? I also took a few minutes to record a video of myself, while walking down the trail, explaining the project, which I might post when I promote it. 
+Trail thoughts were normal thoughts about various topics. One notable mention is the current project I'm working on, [[Projects/Software/Mini Projects/Theatrical Multiverse\|Theatrical Multiverse]], which I've been thinking about a lot in general, about what I need to work on and what I need to do to launch and promote it, and I couldn't avoid those thoughts here. But I didn't mind, because why should I quell my enthusiasm for my own project? I also took a few minutes to record a video of myself, while walking down the trail, explaining the project, which I might post when I promote it. 
 
   
 ### timing 
