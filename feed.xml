@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-12-18T01:02:32Z</updated>
+    <updated>2026-12-18T18:58:26Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -547,6 +547,51 @@ Yes. The field is usually described as &lt;strong&gt;LLM-based interactive drama
 
             </content>
             <atom:link href="https://brianscorner.net/projects/software/photo-prompt-journal/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                Theatrical Multiverse
+                
+            </title>
+            <updated>2026-12-18T18:58:26.000Z</updated>
+            <id>https://brianscorner.net/projects/software/mini-projects/theatrical-multiverse/</id>
+            <content type="html">
+                &lt;p&gt;This is now deployed at &lt;a href=&quot;https://crowdspeare.com/lab/multiverse/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://crowdspeare.com/lab/multiverse/&lt;/a&gt;. Originally this idea was just for In The Heights, but it expanded to &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/media-i-have-consumed/theater/into-the-woods-sondheim-1986/&quot;&gt;Into the Woods&lt;/a&gt; and &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/media-i-have-consumed/theater/hadestown/&quot;&gt;Hadestown&lt;/a&gt; (teen edition), and potential future expansion to more shows as well.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;I&#39;m working on a webpage that takes Youtube performances of &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/media-i-have-consumed/theater/in-the-heights/&quot;&gt;In The Heights&lt;/a&gt;, syncs them up with each other, and then lets you move between the videos as the performances are happening. Imagine one performance singing a song, and then switch to the next performance and it continues the song seamlessly. It will also make it easy to see different takes of the same moment. This is exactly what I used to do for In The Heights, I would watch how different performances enacted the same moment.&lt;/p&gt;
+&lt;p&gt;This project is closely related to &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;CrowdSpeare - Crowdsourced Shakespeare Performances, or More&lt;/a&gt;, at least in spirit, because they both deal with stitching together different groups of performers to compose a performance that is usually just one cast. Not to mention, the experience of watching In The Heights segmented every 5 - 30 seconds would be a similar experience as watching a Shakespeare performance segmented.&lt;/p&gt;
+&lt;p&gt;At the time of writing this, I don&#39;t have a demo of this project ready yet, but I&#39;d like to have one soon.&lt;/p&gt;
+&lt;p&gt;In the heights is on my mind because of the performance I say in &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/misc/what-was-up/november-2026/&quot;&gt;November 2026&lt;/a&gt;.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Semi-similar projects I found online&lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#fn1&quot; id=&quot;fnref1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Infinite Bad Guy --  a YouTube Experiments creation, which is no longer active and cannot be viewed anymore, but it stitched together a few different renditions of a Billie Eilish song. You could click between different versions while it was playing. &lt;a href=&quot;https://experiments.withgoogle.com/infinite-bad-guy&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://experiments.withgoogle.com/infinite-bad-guy&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;In Bb 2.0 - &lt;a href=&quot;https://www.inbflat.net/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://www.inbflat.net/&lt;/a&gt; - A grid of Youtube videos, each with a different instrument, and you can start playing the videos in any amount or order and a unique musical piece will be performed.
+&lt;ul&gt;
+&lt;li&gt;This is really cool!! It&#39;s kind of amazing how something pleasant sounding comes out just by clicking random combinations.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Similar to Bb 2.0, the Youtube channel &lt;code&gt;kutiman&lt;/code&gt; takes videos of people playing instruments and stitches them together into a band playing a finished song. Really cool concept. Example vid - &lt;a href=&quot;https://www.youtube.com/watch?v=WoHxoz_0ykI&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://www.youtube.com/watch?v=WoHxoz_0ykI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Classical music reconstructed from videos of cats playing notes on a piano. Going to be honest, I am not really hearing a cohesive result, but maybe it&#39;s just me. project pag - &lt;a href=&quot;https://coryarcangel.com/works/2009-003-dreiklavierstucke-op-11&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://coryarcangel.com/works/2009-003-dreiklavierstucke-op-11&lt;/a&gt; -- YT playlist &lt;a href=&quot;https://www.youtube.com/playlist?list=PLIVciZ6unaZSRQMwlT0jauk6H8l64G6oU&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://www.youtube.com/playlist?list=PLIVciZ6unaZSRQMwlT0jauk6H8l64G6oU&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;More youtube related projects but less about stitching videos&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Retro tv player &lt;a href=&quot;https://80s.myretrotvs.com/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://80s.myretrotvs.com/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://astronaut.io/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://astronaut.io/&lt;/a&gt; - plays low-view videos with default camera filenames like MOV 0041 or IMG 0181&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://youglish.com/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://youglish.com/&lt;/a&gt; - type a word and it brings up Youtube videos with that word. (Helping English language learners&lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#fn2&quot; id=&quot;fnref2&quot;&gt;[2]&lt;/a&gt;&lt;/sup&gt; find example pronunciation of words)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr class=&quot;footnotes-sep&quot; /&gt;
+&lt;section class=&quot;footnotes&quot;&gt;
+&lt;ol class=&quot;footnotes-list&quot;&gt;
+&lt;li id=&quot;fn1&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;discovery help from ChatGPT &lt;a href=&quot;https://brianscorner.net/#fnref1&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id=&quot;fn2&quot; class=&quot;footnote-item&quot;&gt;&lt;p&gt;or anyone. I could see this being useful for seeing how people pronounce a word you&#39;re unsure about. e.g. I just searched &amp;quot;hegemony&amp;quot; and &amp;quot;asimov&amp;quot; &lt;a href=&quot;https://brianscorner.net/#fnref2&quot; class=&quot;footnote-backref&quot;&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/section&gt;
+
+            </content>
+            <atom:link href="https://brianscorner.net/projects/software/mini-projects/theatrical-multiverse/"></atom:link>
         </entry>
         <entry>
             <title>
@@ -1117,10 +1162,12 @@ It&#39;s time to check on both the lentils and the rice. The lentils should be t
                 CrowdSpeare - Crowdsourced Shakespeare Performances, or More
                 
             </title>
-            <updated>2026-11-25T05:18:04.000Z</updated>
+            <updated>2026-12-18T18:58:26.000Z</updated>
             <id>https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/</id>
             <content type="html">
-                &lt;p&gt;I was laying in bed a few nights ago when this idea spawned into existence and I couldn&#39;t stop thinking about it. It&#39;s kind of a silly idea, but I think it would be fun to create.&lt;/p&gt;
+                &lt;p&gt;Site: &lt;a href=&quot;https://crowdspeare.com/&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://crowdspeare.com/&lt;/a&gt; -- Currently, I just have an email signup form for future updates to the project. &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/mini-projects/theatrical-multiverse/&quot;&gt;Theatrical Multiverse&lt;/a&gt; also became part of the root site.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;A few nights ago, this idea spawned into existence and I couldn&#39;t stop thinking about it. It&#39;s kind of a silly idea, but I think it would be fun to create.&lt;/p&gt;
 &lt;p&gt;Here&#39;s the idea: Select a Shakespeare play and put up the script online. Divide it into short segments (i.e. each speaking line is one segment). Users claim a segment and upload a video of them speaking or acting out that dialogue. Eventually there will be a video for every speaking part, and putting it all together, it will be a Shakespeare performance made up of all these individual parts stitched together.&lt;/p&gt;
 &lt;p&gt;What&#39;s the point? Just for fun, to see what&#39;ll happen, it&#39;s a sort of art experiment, and maybe the result will be funny or interesting. I have an intuition that people would find it fun to contribute and watch the result. The intuition could be wrong but I&#39;m excited enough about the idea to keep moving forward with it. So far I&#39;m just building out a prototype for the interface that shows the script and lets users upload videos. Ideally I will have a web app version and Android/iOS versions.&lt;/p&gt;
 &lt;p&gt;Creating it will be not very hard (especially because of AI assistance). The harder part for projects these days is marketing and getting people to care about it. I actually feel like for this project, this part won&#39;t be too hard either. I can post it online. I also live in NYC where there is plenty of theater community. I have an image in my head of going to a theater school building at Columbia or NYU and putting up some flyers with a QR code and some challenge like &amp;quot;Can you do the best Romeo and Juliet scene&amp;quot; or something better-sounding than that.&lt;/p&gt;
@@ -1637,7 +1684,7 @@ With the snap of a finger:&lt;/p&gt;
                 Whats Up
                 
             </title>
-            <updated>2026-12-13T01:29:23.000Z</updated>
+            <updated>2026-12-18T18:58:26.000Z</updated>
             <id>https://brianscorner.net/misc/whats-up/</id>
             <content type="html">
                 &lt;p&gt;What&#39;s up. What&#39;s going on. What am I doing, reading, interesting stuff to share that I don&#39;t feel like making a separate page for. I don&#39;t expect myself to keep this super regularly updated or fully comprehensive of my activity - but it&#39;s a place to put stuff that I find noteworthy.&lt;/p&gt;
@@ -1648,7 +1695,7 @@ With the snap of a finger:&lt;/p&gt;
 &lt;li&gt;For the most part, settled on a decision to go forward with LLC formation so that the Google Play doesn&#39;t leak my home address on app store pages. LLC formation isn&#39;t particularly cheap in NYC but I guess I&#39;ve decided it&#39;s worth it for me, given I value my privacy, and given that it&#39;s been a long term goal for a while to work on projects that could possibly eventually earn me some money on the side.&lt;/li&gt;
 &lt;li&gt;Continuing to work on &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/photo-prompt-journal/&quot;&gt;Photo Prompt Journal&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;In process of a closed testing phase for &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/play-books-notes-quiz-and-browser/#jumping-to-2026-releasing-a-simplified-version&quot;&gt;Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Still excited about &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;Crowdspeare&lt;/a&gt;. Also working on a related spinoff, &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/mini-projects/in-the-heights-multiverse-video-stitcher/&quot;&gt;In The Heights Multiverse Video Stitcher&lt;/a&gt; which I hope to put out publicly soon, quite excited about it.&lt;/li&gt;
+&lt;li&gt;Still excited about &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;Crowdspeare&lt;/a&gt;. Also working on a related spinoff, &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/mini-projects/theatrical-multiverse/&quot;&gt;Theatrical Multiverse&lt;/a&gt; which I hope to put out publicly soon, quite excited about it.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;Culture
@@ -7094,7 +7141,7 @@ Mushroom gyro from Mama Tierra&lt;br /&gt;
                 Cold Spring Day Hike - December 10, 2026
                 
             </title>
-            <updated>2026-12-13T00:42:58.000Z</updated>
+            <updated>2026-12-18T18:58:26.000Z</updated>
             <id>https://brianscorner.net/lifestyle/travel/cold-spring-day-hike-december-10-2026/</id>
             <content type="html">
                 &lt;p&gt;I&#39;ve been wanting to go for a hike out of the city for a while. I had a proper hiking trip in &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/lifestyle/travel/bellingham-wa-2026/&quot;&gt;Bellingham, WA&lt;/a&gt; a few months ago, but I want to hike more. I&#39;ve also vaguely wanted to go camping/backpacking (likely solo) but I&#39;m guessing I won&#39;t get to that until next spring.&lt;/p&gt;
@@ -7134,7 +7181,7 @@ Mushroom gyro from Mama Tierra&lt;br /&gt;
 &lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Lifestyle/Travel/Assets/Pasted%20image%2020261212194032.png&quot; alt=&quot;Pasted image 20261212194032.png&quot; /&gt;&lt;/p&gt;
 &lt;h3 id=&quot;thinking-on-the-trail&quot; tabindex=&quot;-1&quot;&gt;thinking on the trail&lt;/h3&gt;
 &lt;p&gt;I am not one to listen to music or anything at all when on a hike. I&#39;m here to be immersed in nature. It was a nice lack of input compared to normal NYC life where a commute often has me listening to a podcast or music. Four hours with just my own thoughts. I need this more often than I let(/make) myself have it these days.&lt;/p&gt;
-&lt;p&gt;Trail thoughts were normal thoughts about various topics. One notable mention is the current project I&#39;m working on, &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/mini-projects/in-the-heights-multiverse-video-stitcher/&quot;&gt;In The Heights Multiverse Video Stitcher&lt;/a&gt;, which I&#39;ve been thinking about a lot in general, about what I need to work on and what I need to do to launch and promote it, and I couldn&#39;t avoid those thoughts here. But I didn&#39;t mind, because why should I quell my enthusiasm for my own project? I also took a few minutes to record a video of myself, while walking down the trail, explaining the project, which I might post when I promote it.&lt;/p&gt;
+&lt;p&gt;Trail thoughts were normal thoughts about various topics. One notable mention is the current project I&#39;m working on, &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/mini-projects/theatrical-multiverse/&quot;&gt;Theatrical Multiverse&lt;/a&gt;, which I&#39;ve been thinking about a lot in general, about what I need to work on and what I need to do to launch and promote it, and I couldn&#39;t avoid those thoughts here. But I didn&#39;t mind, because why should I quell my enthusiasm for my own project? I also took a few minutes to record a video of myself, while walking down the trail, explaining the project, which I might post when I promote it.&lt;/p&gt;
 &lt;h3 id=&quot;timing&quot; tabindex=&quot;-1&quot;&gt;timing&lt;/h3&gt;
 &lt;p&gt;Earlier than normal wakeup for me, but not bad, and I was feeling awake enough to proceed. I caught the train around 9am and it was about an hour&#39;s ride to Cold Spring. I had some cold overnight oats from a plastic baggy on the train as a small breakfast. Got on the ~3pm train back to nyc.&lt;/p&gt;
 &lt;hr class=&quot;footnotes-sep&quot; /&gt;
@@ -9810,14 +9857,14 @@ Build civilization, following How to Invent Everything&lt;/p&gt;
                 Writing Advice - Write a bad first draft
                 
             </title>
-            <updated>2026-12-18T01:02:32.000Z</updated>
+            <updated>2026-12-18T18:58:26.000Z</updated>
             <id>https://brianscorner.net/interests/creative/writing/writing-advice-write-a-bad-first-draft/</id>
             <content type="html">
                 &lt;p&gt;I&#39;ve heard this advice before but it was brought up on a podcast I am listening to, and I want to note down the exact wording. Podcast is &amp;quot;Let&#39;s Learn Everything&amp;quot;, episode 117&lt;sup class=&quot;footnote-ref&quot;&gt;&lt;a href=&quot;https://brianscorner.net/#fn1&quot; id=&quot;fnref1&quot;&gt;[1]&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Ann Lammott&#39;s essay called &amp;quot;Shitty First Drafts&amp;quot;: &amp;quot;The only way I can get anything written at all is to write really, really shitty first drafts. The first draft is the child&#39;s draft where you let it all pour out, and then let it romp all over the place, knowing that noone is going to see it, and you can shape it up later.&amp;quot;&lt;/li&gt;
 &lt;li&gt;Simpsons writer John Swartzwelder: &amp;quot;Since writing is very hard and rewriting is comparatively easy and rather fun, I always write my scripts all the way through, as fast as I can, the first day if possible, putting in crap jokes and pattern dialogue.... Then the next day, when I get up, the script&#39;s been written. It&#39;s lousy, but it&#39;s a script. Hard part is done, it&#39;s like a crappy little elf has snuck into my office and done all my work for me, and then left with a tip of his crappy hat. All I have to do from that point on is to fix it, so I&#39;ve taken a very hard job (writing) and turned it into an easy one (rewriting) overnight&amp;quot;.&lt;/li&gt;
-&lt;li&gt;Writer for Weapons - &amp;quot;What happens is because I don&#39;t care, something I really love will come into it. Letting yourself be bad is freeing.&amp;quot;&lt;/li&gt;
+&lt;li&gt;Zach Craiger, writer for Weapons - &amp;quot;What happens is because I don&#39;t care, something I really love will come into it. Letting yourself be bad is freeing.&amp;quot;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr class=&quot;footnotes-sep&quot; /&gt;
 &lt;section class=&quot;footnotes&quot;&gt;
