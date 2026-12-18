@@ -1,0 +1,7 @@
+---
+{"dg-publish":true,"permalink":"/interests/creative/writing/writing-advice-write-a-bad-first-draft/","dgPassFrontmatter":true}
+---
+
+I've heard this advice before but it was brought up on a podcast I am listening to, and I want to note down the exact wording. Podcast is "Let's Learn Everything", episode 117^["Detecting Neutrinos & Why Bad Writing Is Good". This podcast is a comedy-science podcast. They are three funny people, they discuss one science topic and one miscellaneous topic in each episode, in the form of teaching each other about the topic.].
+- Ann Lammott's essay called "Shitty First Drafts": "The only way I can get anything written at all is to write really, really shitty first drafts. The first draft is the child's draft where you let it all pour out, and then let it romp all over the place, knowing that noone is going to see it, and you can shape it up later."
+- Simpsons writer John Swartzwelder: "Since writing is very hard and rewriting is comparatively easy and rather fun, I always write my scripts all the way through, as fast as I can, the first day if possible, putting in crap jokes and pattern dialogue.... Then the next day, when I get up, the script's been written. It's lousy, but it's a script. Hard part is done, it's like a crappy little elf has snuck into my office and done all my work for me, and then left with a tip of his crappy hat. All I have to do from that point on is to fix it, so I've taken a very hard job (writing) and turned it into an easy one (rewriting) overnight".
