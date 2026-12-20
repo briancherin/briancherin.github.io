@@ -15,6 +15,8 @@ What's up. What's going on. What am I doing, reading, interesting stuff to share
 	- Saw a screening of *The Debut*, a new A24 film, and there was a Q&A with Jessie Eisenberg (the director) and Julianne Moore (lead actor). Really awesome experience. Liked the movie a lot too. 
 	- Reading [[Media I Have Consumed/Books/Fiction/Cloud Atlas by David Mitchell\|Cloud Atlas by David Mitchell]]
 - Went on a hike: [[Lifestyle/Travel/Cold Spring Day Hike - December 10, 2026\|Cold Spring Day Hike - December 10, 2026]]
+- Random stuff
+	- Enjoyed Evan Hadfield's video essay on how he made his father (astronaut Chris Hadfield) famous: https://www.youtube.com/watch?v=5PJViJzAX8c
 
 
 #### Past months:
