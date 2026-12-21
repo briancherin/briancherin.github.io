@@ -10,6 +10,7 @@ What's up. What's going on. What am I doing, reading, interesting stuff to share
 	- Continuing to work on [[Projects/Software/Photo Prompt Journal\|Photo Prompt Journal]]
 	- In process of a closed testing phase for [[Projects/Software/Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version\|Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version]]. 
 	- Still excited about [[Projects/Software/CrowdSpeare - Crowdsourced Shakespeare Performances, or More\|Crowdspeare]]. Also working on a related spinoff, [[Projects/Software/Mini Projects/Theatrical Multiverse\|Theatrical Multiverse]] which I hope to put out publicly soon, quite excited about it.
+		- To promote Theatrical Multiverse, I started a TikTok account and posted some compilations. One actually has gotten 140k views in just a few days. I'm unsure if I'm going to continue with posting compilations like this. However, this experience has been jumpstarting several more ideas for content creation in this space -- potentially recording interviews with actors from these productions, or creating animations for theater scenes.
 - Culture
 	- Saw *Rocky Horror Show* on Broadway. Very fun!
 	- Saw a screening of *The Debut*, a new A24 film, and there was a Q&A with Jessie Eisenberg (the director) and Julianne Moore (lead actor). Really awesome experience. Liked the movie a lot too. 
