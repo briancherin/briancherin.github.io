@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-12-21T21:36:38Z</updated>
+    <updated>2026-12-22T19:57:02Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -10847,10 +10847,11 @@ Gen 3 images of my potential costume slifhtly diff styles each
                 Infinite Self
                 
             </title>
-            <updated>2026-12-15T21:04:24.000Z</updated>
+            <updated>2026-12-22T19:57:02.000Z</updated>
             <id>https://brianscorner.net/creations/comic/infinite-self/</id>
             <content type="html">
-                &lt;style&gt;
+                &lt;p&gt;A little comic strip I made back in 2020.&lt;/p&gt;
+&lt;style&gt;
 .comic-carousel {
   display: flex;
   gap: 18px;
