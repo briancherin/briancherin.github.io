@@ -2,6 +2,7 @@
 {"dg-publish":true,"dgShowToc":false,"permalink":"/creations/comic/infinite-self/","dgPassFrontmatter":true}
 ---
 
+A little comic strip I made back in 2020.
 
 <style>
 .comic-carousel {
