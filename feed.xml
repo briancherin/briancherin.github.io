@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-12-25T22:47:32Z</updated>
+    <updated>2026-12-25T22:55:56Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -1641,7 +1641,7 @@ With the snap of a finger:&lt;/p&gt;
                 Whats Up
                 
             </title>
-            <updated>2026-12-21T21:36:38.000Z</updated>
+            <updated>2026-12-25T22:55:56.000Z</updated>
             <id>https://brianscorner.net/misc/whats-up/</id>
             <content type="html">
                 &lt;p&gt;What&#39;s up. What&#39;s going on. What am I doing, reading, interesting stuff to share that I don&#39;t feel like making a separate page for. I don&#39;t expect myself to keep this super regularly updated or fully comprehensive of my activity - but it&#39;s a place to put stuff that I find noteworthy.&lt;/p&gt;
@@ -1649,14 +1649,23 @@ With the snap of a finger:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Dev
 &lt;ul&gt;
-&lt;li&gt;For the most part, settled on a decision to go forward with LLC formation so that the Google Play doesn&#39;t leak my home address on app store pages. LLC formation isn&#39;t particularly cheap in NYC but I guess I&#39;ve decided it&#39;s worth it for me, given I value my privacy, and given that it&#39;s been a long term goal for a while to work on projects that could possibly eventually earn me some money on the side.&lt;/li&gt;
-&lt;li&gt;Continuing to work on &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/photo-prompt-journal/&quot;&gt;Photo Prompt Journal&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;For the most part, settled on a decision to go forward with LLC formation so that the Google Play doesn&#39;t leak my home address on app store pages. LLC formation isn&#39;t particularly cheap in NYC but I guess I&#39;ve decided it&#39;s worth it for me, given I value my privacy, and given that it&#39;s been a long term goal for a while to work on projects that could possibly eventually earn me some money on the side.
+&lt;ul&gt;
+&lt;li&gt;Actually, Crowdspeare is taking over for now I&#39;m holding off on app dev. Likely will circle back eventually thought.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Continuing to work on &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/photo-prompt-journal/&quot;&gt;Photo Prompt Journal&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;See &#39;actually&#39; above...&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
 &lt;li&gt;In process of a closed testing phase for &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/play-books-notes-quiz-and-browser/#jumping-to-2026-releasing-a-simplified-version&quot;&gt;Play Books Notes Quiz and Browser#Jumping to 2026 -- releasing a simplified version&lt;/a&gt;.&lt;/li&gt;
 &lt;li&gt;Still excited about &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;Crowdspeare&lt;/a&gt;. Also working on a related spinoff, &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/mini-projects/theatrical-multiverse/&quot;&gt;Theatrical Multiverse&lt;/a&gt; which I hope to put out publicly soon, quite excited about it.
 &lt;ul&gt;
-&lt;li&gt;To promote Theatrical Multiverse, I started a TikTok account and posted some compilations. One actually has gotten 140k views in just a few days. I&#39;m unsure if I&#39;m going to continue with posting compilations like this. However, this experience has been jumpstarting several more ideas for content creation in this space -- potentially recording interviews with actors from these productions, or creating animations for theater scenes.&lt;/li&gt;
+&lt;li&gt;To promote Theatrical Multiverse, I started a TikTok account and posted some compilations. One actually has gotten 140k views in just a few days (and then another, on Instagram, has gotten 450k!). I&#39;m unsure if I&#39;m going to continue with posting compilations like this. However, this experience has been jumpstarting several more ideas for content creation in this space -- potentially recording interviews with actors from these productions, or creating animations for theater scenes.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
+&lt;li&gt;Since writing the above bullet point, Crowdspeare has continued dominating my free time and I&#39;m excited to see where it goes. It&#39;s kind of pulling together a lot of different interests of mine, both established interests (theater, software development, drawing, animation) as well as budding interests (documentary filmmaking, journalism, storytelling). I&#39;m pushed forward by the excitement of the rush of virality in the couple of early videos I&#39;ve posted (see above) -- though I know this isn&#39;t a guarantee that high viewership will continue, especially as I shift to more original content rather than just compiling existing clips. But because it&#39;s so aligned with my interests, it has been really fun and exciting and, though it takes time and it really is a sort of work and a sort of second job, it doesn&#39;t really feel like work. It also helps that it&#39;s currently gravitating around &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/media-i-have-consumed/theater/hadestown/&quot;&gt;Hadestown&lt;/a&gt;, my favorite musical, but I do want to expand it beyond just Hadestown. But the fanbase has swarmed the couple things I&#39;ve posted, so I&#39;m obviously not going to scrap that lead.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;Culture
@@ -1670,6 +1679,13 @@ With the snap of a finger:&lt;/p&gt;
 &lt;li&gt;Random stuff
 &lt;ul&gt;
 &lt;li&gt;Enjoyed Evan Hadfield&#39;s video essay on how he made his father (astronaut Chris Hadfield) famous: &lt;a href=&quot;https://www.youtube.com/watch?v=5PJViJzAX8c&quot; target=&quot;_blank&quot; class=&quot;external-link&quot;&gt;https://www.youtube.com/watch?v=5PJViJzAX8c&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Creative
+&lt;ul&gt;
+&lt;li&gt;Enjoying playing through &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/music/instruments/piano/piano/&quot;&gt;piano&lt;/a&gt; sheet music per usual&lt;/li&gt;
+&lt;li&gt;Trying out some animation - example creation, &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/creations/digital-art/animation/eurydice-s-candle/&quot;&gt;Eurydice&#39;s Candle&lt;/a&gt; -- I&#39;m not particularly happy with that result but it&#39;s a starting point. Going into animation right now is inspired by the thought that I could make Crowdspeare narrative videos with animations portraying stage scenes, but also I&#39;ve wanted to get into animating for quite a while so it makes sense for me to work on either way.&lt;/li&gt;
+&lt;li&gt;The animation work is making me get back to the goal of &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/drawing/drawing-people-from-imagination/&quot;&gt;Drawing People From Imagination&lt;/a&gt; so I&#39;m getting back to the &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/drawing/proko-course-figure-drawing-fundamentals/&quot;&gt;Proko course&lt;/a&gt;. I&#39;m excited about this, I think it&#39;s long overdue for me to formally get better at my drawing skills and especially for drawing figures. (Wanting to be able to make something presentable for Crowdspeare is again a motivator here, but it&#39;s also just been a long term goal either way.)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
