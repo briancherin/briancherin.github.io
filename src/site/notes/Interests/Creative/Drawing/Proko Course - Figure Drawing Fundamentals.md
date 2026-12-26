@@ -17,4 +17,8 @@ Some sketches from day 1:
 | ![Pasted image 20261225174645.png](/img/user/Interests/Creative/Drawing/Assets/Pasted%20image%2020261225174645.png) | ![Pasted image 20261225174658.png](/img/user/Interests/Creative/Drawing/Assets/Pasted%20image%2020261225174658.png) |
 | ------------------------------------ | ------------------------------------ |
 
+Something's working, because later in the day I did this (digital obviously, with wacom tablet), with no reference:
+![Pasted image 20261225233659.png|300](/img/user/Interests/Creative/Drawing/Assets/Pasted%20image%2020261225233659.png)
+
+
 
