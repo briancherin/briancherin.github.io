@@ -20,5 +20,5 @@ Some sketches from day 1:
 Something's working, because later in the day I did this (digital obviously, with wacom tablet), with no reference:
 ![Pasted image 20261225233659.png|300](/img/user/Interests/Creative/Drawing/Assets/Pasted%20image%2020261225233659.png)
 
-
+At least feels like a little bit of progress. Maybe the gesture exercise just gave me more confidence in coming up with something like this, but also it was literally just practice with a bunch of figures so it makes sense to be able to remember what kind of strokes I was making for those and then redo them from memory.
 
