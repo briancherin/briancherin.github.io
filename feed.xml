@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-12-26T04:56:54Z</updated>
+    <updated>2026-12-26T15:19:41Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -1641,7 +1641,7 @@ With the snap of a finger:&lt;/p&gt;
                 Whats Up
                 
             </title>
-            <updated>2026-12-25T22:55:56.000Z</updated>
+            <updated>2026-12-26T15:19:41.000Z</updated>
             <id>https://brianscorner.net/misc/whats-up/</id>
             <content type="html">
                 &lt;p&gt;What&#39;s up. What&#39;s going on. What am I doing, reading, interesting stuff to share that I don&#39;t feel like making a separate page for. I don&#39;t expect myself to keep this super regularly updated or fully comprehensive of my activity - but it&#39;s a place to put stuff that I find noteworthy.&lt;/p&gt;
@@ -1684,7 +1684,7 @@ With the snap of a finger:&lt;/p&gt;
 &lt;li&gt;Creative
 &lt;ul&gt;
 &lt;li&gt;Enjoying playing through &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/music/instruments/piano/piano/&quot;&gt;piano&lt;/a&gt; sheet music per usual&lt;/li&gt;
-&lt;li&gt;Trying out some animation - example creation, &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/creations/digital-art/animation/eurydice-s-candle/&quot;&gt;Eurydice&#39;s Candle&lt;/a&gt; -- I&#39;m not particularly happy with that result but it&#39;s a starting point. Going into animation right now is inspired by the thought that I could make Crowdspeare narrative videos with animations portraying stage scenes, but also I&#39;ve wanted to get into animating for quite a while so it makes sense for me to work on either way.&lt;/li&gt;
+&lt;li&gt;Trying out some animation - example creation, &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/animation/animation-journal/&quot;&gt;Animation journal&lt;/a&gt; -- I&#39;m not particularly happy with that result but it&#39;s a starting point. Going into animation right now is inspired by the thought that I could make Crowdspeare narrative videos with animations portraying stage scenes, but also I&#39;ve wanted to get into animating for quite a while so it makes sense for me to work on either way.&lt;/li&gt;
 &lt;li&gt;The animation work is making me get back to the goal of &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/drawing/drawing-people-from-imagination/&quot;&gt;Drawing People From Imagination&lt;/a&gt; so I&#39;m getting back to the &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/drawing/proko-course-figure-drawing-fundamentals/&quot;&gt;Proko course&lt;/a&gt;. I&#39;m excited about this, I think it&#39;s long overdue for me to formally get better at my drawing skills and especially for drawing figures. (Wanting to be able to make something presentable for Crowdspeare is again a motivator here, but it&#39;s also just been a long term goal either way.)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
@@ -10350,6 +10350,20 @@ I also started recently (2026) following raminnazer on Instagram which also fits
 
             </content>
             <atom:link href="https://brianscorner.net/interests/creative/coding/creative-coding/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                Animation journal
+                
+            </title>
+            <updated>2026-12-26T15:19:41.000Z</updated>
+            <id>https://brianscorner.net/interests/creative/animation/animation-journal/</id>
+            <content type="html">
+                &lt;p&gt;12/24/2026 - Eurydice from &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/media-i-have-consumed/theater/hadestown/&quot;&gt;Hadestown&lt;/a&gt; - the Fates blowing out her candle. My first go at animation using Krita and my old Wacom tablet. I have a lot to improve on. Motivating me to go back to working on the Proko course I mentioned in &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/interests/creative/drawing/drawing-people-from-imagination/&quot;&gt;Drawing People From Imagination&lt;/a&gt;. Animation of course is a whole different beast from just drawing itself.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://brianscorner.net/img/user/Interests/Creative/Animation/Assets/animation-v1.gif&quot; alt=&quot;animation-v1.gif&quot; /&gt;&lt;/p&gt;
+
+            </content>
+            <atom:link href="https://brianscorner.net/interests/creative/animation/animation-journal/"></atom:link>
         </entry>
         <entry>
             <title>
