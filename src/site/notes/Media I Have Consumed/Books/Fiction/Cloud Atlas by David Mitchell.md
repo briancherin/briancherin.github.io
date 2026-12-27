@@ -51,3 +51,8 @@ Somni
 - I am so curious if we will come back to hear more stories about these characters or if it's just one and done. Like, Somni's story is *mostly* done, because presumably the "lighthouse" is an execution, but is it? And she never really got to finish telling about what happened after the movie, but maybe it's obvious that he gets arrested and then sentenced and so on. But there *could* be more to tell.
 - Had to chuckle when Cavendish story turned out to be a movie.... Is this just going to keep happening. Is the point of this book that everything story is just a story within another story. I wouldn't be upset, but it's a strange sensation, developing attachment to each character and story and then feeling a slap in the face when they are in-universe fiction.
 - I quite enjoyed the depiction of the clone experience, escape/ascension, and her implied desire to rebel.^[[[Ghost Quartet - Dave Malloy (2014)#^62de2a\|love a good rebellion]]]. Also the treatment of the clones was reminiscent of [[Lifestyle/Veganism/Veganism\|vegan]] ideals especially when compared to animals tested in labs (but also of course slavery and servitude parallels).
+
+
+Sloosha's crossing and everything after
+- Really liked this story. Happy that it didn't at least have an awful ending like most of the others (though, seems we'll be getting the rest of the other stories so we'll see).
+
