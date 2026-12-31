@@ -8,6 +8,8 @@ This was a great off-broadway show and I would totally see future works by the c
 
 ![Pasted image 20261230220103.png](/img/user/Media%20I%20Have%20Consumed/Theater/Assets/Pasted%20image%2020261230220103.png)
 
+**Below is some mind dump about the ending of the show.**
+
 >[!DANGER] Spoilers ahead.
 >>[!DANGER] Spoilers ahead.
 >>>[!DANGER] Spoilers ahead.
