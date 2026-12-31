@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-12-27T03:43:11Z</updated>
+    <updated>2026-12-31T03:00:39Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -112,6 +112,35 @@ document.getElementById(&quot;random-note-button&quot;)
 
             </content>
             <atom:link href="https://brianscorner.net/random-topics/solar-punk/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                Rachel&#39;s Reasons for Living
+                
+            </title>
+            <updated>2026-12-31T03:00:39.000Z</updated>
+            <id>https://brianscorner.net/random-topics/rachel-s-reasons-for-living/</id>
+            <content type="html">
+                &lt;p&gt;From the book &lt;em&gt;Eternal Life&lt;/em&gt; by Dara Horn:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;Then there were other reasons for living too, ones that mortals rarely thought of but that raged like fires in Rachel’s mind:&lt;/em&gt;&lt;br /&gt;
+&lt;em&gt;To correct mistakes.&lt;/em&gt;&lt;br /&gt;
+&lt;em&gt;To avoid regret.&lt;/em&gt;&lt;br /&gt;
+&lt;em&gt;To accept regret.&lt;/em&gt;&lt;br /&gt;
+&lt;em&gt;To change.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I read this book in February 2020 and to be honest, at the time of writing this note in 2026, I&#39;ve forgotten a lot of the plot of this book and even the exact context of this quote.&lt;/p&gt;
+&lt;p&gt;That being said, this passage was one of the things I highlighted in the book and saved in Google Keep. It became something I occasionally looked back at and thought about over the years. So it&#39;s become a part of my mental language in how I think about ways to live a good life.&lt;/p&gt;
+&lt;p&gt;Because even though the context here is her &amp;quot;reasons for living&amp;quot;, it sticks more out in my head as &amp;quot;how to live a good life&amp;quot;. Correct mistakes, avoid regret, accept regret, and change.&lt;/p&gt;
+&lt;p&gt;Sometimes, in life, I realize that I need to fix something that should have been different. I think of Rachel&#39;s &lt;em&gt;To correct mistakes&lt;/em&gt;, and I feel confident that it is worth correcting.&lt;/p&gt;
+&lt;p&gt;When I have a decision to make and I wonder if it&#39;s worth whatever the cost is, and I wonder if one day I will look back and wish I did it differently, I think of Rachel&#39;s &lt;em&gt;To avoid regret&lt;/em&gt;, and I am driven to overcome discomfort and do what I need to do.&lt;/p&gt;
+&lt;p&gt;When I look back at something that I am disappointed about, especially regarding my own action, but that can not be changed or amended, I think of Rachel&#39;s &lt;em&gt;To accept regret&lt;/em&gt;, and I feel some peace.&lt;/p&gt;
+&lt;p&gt;Finally, when I reflect on whether life may ever become dull or whether I may someday become stagnant, I think of Rachel&#39;s &lt;em&gt;To change&lt;/em&gt;, and I am revitalized with the excitement (and uncertainty) of a life that will never not be interesting.&lt;/p&gt;
+&lt;p&gt;Some of these I think of more often than others, just as brief flashes of thought, but this passage has got its little bit of real estate tucked in a corner in the back of my mind and occasionally sends up a signal flare when the time is right.&lt;/p&gt;
+&lt;p&gt;I love books for this. Even if I keep just this small passage, from this 200 page book, it has left an imprint on me. And I don&#39;t believe I would have gotten the same impact if I had read the quote out of context - it is tethered to the story it came from, and even if I don&#39;t have perfect recall of the details of that story, I remember the essence and the feeling of it, and the emotion of the character.&lt;/p&gt;
+
+            </content>
+            <atom:link href="https://brianscorner.net/random-topics/rachel-s-reasons-for-living/"></atom:link>
         </entry>
         <entry>
             <title>
@@ -642,13 +671,13 @@ Yes. The field is usually described as &lt;strong&gt;LLM-based interactive drama
                 Mini Projects
                 
             </title>
-            <updated>2026-12-25T22:47:32.000Z</updated>
+            <updated>2026-12-31T03:00:39.000Z</updated>
             <id>https://brianscorner.net/projects/software/mini-projects/mini-projects/</id>
             <content type="html">
                 &lt;p&gt;&lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#coding&quot;&gt;#coding&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#project&quot;&gt;#project&lt;/a&gt; &lt;a class=&quot;tag&quot; onclick=&quot;toggleTagSearch(this)&quot; data-content=&quot;#miniproject&quot;&gt;#miniproject&lt;/a&gt;&lt;/p&gt;
 &lt;ul class=&quot;block-language-dataview&quot;&gt;
-&lt;li&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/meta/on-blogging/please-don-t-spearphish-me-creating-an-obsidian-plugin/&quot;&gt;Please Don&#39;t Spearphish Me (Creating an Obsidian Plugin)&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/mini-projects/restaurant-ai-vr-simulation/&quot;&gt;Restaurant AI VR Simulation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/meta/on-blogging/please-don-t-spearphish-me-creating-an-obsidian-plugin/&quot;&gt;Please Don&#39;t Spearphish Me (Creating an Obsidian Plugin)&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 
             </content>
@@ -3072,6 +3101,67 @@ Are part of the same consciousness.&amp;quot;&lt;br /&gt;
 
             </content>
             <atom:link href="https://brianscorner.net/media-i-have-consumed/theater/company-a-musical-comedy-sondheim-1970/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                Bigfoot Ripped My Dog In Half I Saw It
+                
+            </title>
+            <updated>2026-12-31T03:00:39.000Z</updated>
+            <id>https://brianscorner.net/media-i-have-consumed/theater/bigfoot-ripped-my-dog-in-half-i-saw-it/</id>
+            <content type="html">
+                &lt;p&gt;This was a great off-broadway show and I would totally see future works by the creators (Xhloe and Natasha). A two woman show, sort of clown-mime vibes. Strongly themed around misinformation and paranoia. Really awesome sound design (lights were pretty good too). They performed so many roles and it felt like the stage was full of distinct characters. It was a compelling, fast-paced story and a pleasure to see it unfold. I went with a few friends and we each walked out of the theater with different understandings of the ending -- if someone were to say the show was confusing, I would say... that was kind of the point.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!DANGER] Spoilers ahead.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I saw this a few weeks ago but I want to note down what I remember about the central question: Did they do it? Did the two teenage girls rip the dog in half? Also, was there ever a stop sign at all?&lt;/p&gt;
+&lt;p&gt;Our first understanding of what happens is that they crashed into a stop sign, but didn&#39;t want to get in trouble with the cops. So they told the cops that they saw Big Foot and Big Foot was the one who knocked the stop sign down.&lt;/p&gt;
+&lt;p&gt;Later in the show, the girls seem to believe (or are arguing with each other about it) that there never was a stop sign. It was a story they made up. There never was a stop sign. So what did the cop pull them over for? The next explanation would be that they hit the dog with the car. They didn&#39;t want anyone to know they hit it, so they blamed Big Foot on it, and say that Big Foot was the one who ripped the dog in half. This would have been on day 0, when the cop was there (maybe they even were the one who called the cop), even though in the initial narrative it seems like they found the ripped dog later on in the events that proceeded. Part of &amp;quot;blamed big foot on it&amp;quot; would have been that they had ripped the dog in half. Later on we hear the cop reference a body bag (or just garbage bag?) which presumably had the dog&#39;s body in it which the girls had in their trunk (so maybe the girls hit the dog, and then the cop pulled them over for a different reason, like maybe they also hit the stop sign? but then I don&#39;t see why there would have been the whole &amp;quot;the stop sign never existed&amp;quot; thing).&lt;/p&gt;
+
+            </content>
+            <atom:link href="https://brianscorner.net/media-i-have-consumed/theater/bigfoot-ripped-my-dog-in-half-i-saw-it/"></atom:link>
         </entry>
         <entry>
             <title>
