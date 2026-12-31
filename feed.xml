@@ -3,7 +3,7 @@
     <title>Brian&#39;s Corner</title>
     <atom:link href="https://brianscorner.net/feed.xml" rel="self"></atom:link>
     <atom:link href="https://brianscorner.net"></atom:link>
-    <updated>2026-12-31T16:00:22Z</updated>
+    <updated>2026-12-31T16:02:34Z</updated>
     <id>https://brianscorner.net</id>
         <entry>
             <title>
@@ -1209,6 +1209,19 @@ It&#39;s time to check on both the lentils and the rice. The lentils should be t
 
             </content>
             <atom:link href="https://brianscorner.net/projects/software/book-forum/"></atom:link>
+        </entry>
+        <entry>
+            <title>
+                CrowdSpeare Content Creation
+                
+            </title>
+            <updated>2026-12-31T16:02:34.000Z</updated>
+            <id>https://brianscorner.net/projects/content-creation/crowd-speare/crowd-speare-content-creation/</id>
+            <content type="html">
+                &lt;p&gt;I started posting to social media with the intention of promoting my &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/mini-projects/theatrical-multiverse/&quot;&gt;Theatrical Multiverse&lt;/a&gt; project (which itself was an extension/tangent of &lt;a class=&quot;internal-link&quot; target=&quot;&quot; data-note-icon=&quot;&quot; href=&quot;https://brianscorner.net/projects/software/crowd-speare-crowdsourced-shakespeare-performances-or-more/&quot;&gt;CrowdSpeare - Crowdsourced Shakespeare Performances, or More&lt;/a&gt;. After gaining traction on my first couple of short-form videos, I realized that I would really enjoy building up content for its own sake.&lt;/p&gt;
+
+            </content>
+            <atom:link href="https://brianscorner.net/projects/content-creation/crowd-speare/crowd-speare-content-creation/"></atom:link>
         </entry>
         <entry>
             <title>
