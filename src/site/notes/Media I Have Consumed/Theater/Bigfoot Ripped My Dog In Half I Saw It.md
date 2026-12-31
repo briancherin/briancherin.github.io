@@ -4,6 +4,10 @@
 
 This was a great off-broadway show and I would totally see future works by the creators (Xhloe and Natasha). A two woman show, sort of clown-mime vibes. Strongly themed around misinformation and paranoia. Really awesome sound design (lights were pretty good too). They performed so many roles and it felt like the stage was full of distinct characters. It was a compelling, fast-paced story and a pleasure to see it unfold. I went with a few friends and we each walked out of the theater with different understandings of the ending -- if someone were to say the show was confusing, I would say... that was kind of the point.
 
+![Pasted image 20261230220039.png](/img/user/Media%20I%20Have%20Consumed/Theater/Assets/Pasted%20image%2020261230220039.png)
+
+![Pasted image 20261230220103.png](/img/user/Media%20I%20Have%20Consumed/Theater/Assets/Pasted%20image%2020261230220103.png)
+
 >[!DANGER] Spoilers ahead.
 >>[!DANGER] Spoilers ahead.
 >>>[!DANGER] Spoilers ahead.
